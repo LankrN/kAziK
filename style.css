@@ -1,0 +1,80 @@
+body {
+  font-family: sans-serif;
+  background: linear-gradient(to right, #f0f0f0, #d0e0ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.slots {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.slot {
+  font-size: 50px;
+  margin: 0 15px;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background: #f9f9f9;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+#message {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+@keyframes spin {
+  0% { transform: scale(1) rotateX(0deg); opacity: 0.2; }
+  50% { transform: scale(1.2) rotateX(180deg); opacity: 1; }
+  100% { transform: scale(1) rotateX(360deg); opacity: 1; }
+}
+
+.slot {
+  font-size: 50px;
+  margin: 0 15px;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background: #f9f9f9;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.spinning {
+  animation: spin 0.6s ease;
+}
